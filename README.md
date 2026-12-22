@@ -1,3 +1,7 @@
+> AVISO: Esto es un fork del repositorio Minguelasgo-2013/Miguelasgo-Tube
+> 
+> Este es el repo original: https://github.com/Minguelasgo-2013/Miguelasgo-Tube
+
 # 🎬 LocalTube
 
 Tu propio YouTube casero, corriendo desde un pen drive o directamente tu PC en tu red local.
