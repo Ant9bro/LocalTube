@@ -10,6 +10,8 @@ y se sirve a cualquier dispositivo conectado a tu misma red WiFi.
 
 ```
 LocalTube/
+
+├── iniciar.bat           ← doble clic / "start iniciar.bat" para arrancar
 ├── iniciar.sh           ← doble clic / "bash iniciar.sh" para arrancar
 ├── server.py             ← el servidor (alternativa manual)
 ├── data.json              ← se crea solo: vídeos y comentarios
