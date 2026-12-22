@@ -1,7 +1,7 @@
-# 🎬 Miguelasgo Tube
+# 🎬 LocalTube
 
-Tu propio YouTube casero, corriendo desde un pen drive en tu red local.
-Sin Firebase, sin tarjetas de crédito, sin nube — todo vive en tu pen drive
+Tu propio YouTube casero, corriendo desde un pen drive o directamente tu PC en tu red local.
+Sin Firebase, sin tarjetas de crédito, sin nube — todo vive en tu pen drive/ordenador
 y se sirve a cualquier dispositivo conectado a tu misma red WiFi.
 
 ---
@@ -9,7 +9,7 @@ y se sirve a cualquier dispositivo conectado a tu misma red WiFi.
 ## 📁 Estructura del proyecto
 
 ```
-miguelasgo-tube-local/
+LocalTube/
 ├── iniciar.sh           ← doble clic / "bash iniciar.sh" para arrancar
 ├── server.py             ← el servidor (alternativa manual)
 ├── data.json              ← se crea solo: vídeos y comentarios
@@ -25,17 +25,13 @@ miguelasgo-tube-local/
 ## 📥 Cómo descargarlo desde GitHub
 
 ```bash
-git clone https://github.com/TU_USUARIO/miguelasgo-tube.git
-cd miguelasgo-tube
+git clone https://github.com/Ant9bro/LocalTube.git
+cd LocalTube
+# Ejecutar el script de iniciación (recomendado):
+bash iniciar.sh
+# Para ejecutar directamente:
 python3 server.py
 ```
-
-> 📌 **Nota:** los vídeos (`videos/`), miniaturas (`thumbs/`) y datos
-> generados (`data.json`, `usuarios.json`) **no se suben a GitHub** —
-> están en `.gitignore` a propósito. Al clonar el repo, esas carpetas
-> empiezan vacías. Esto significa que **las cuentas son propias de
-> cada copia del proyecto** — si mueves el proyecto a otro pen drive
-> sin copiar `usuarios.json`, las cuentas no viajan con él.
 
 ---
 
@@ -43,7 +39,7 @@ python3 server.py
 
 ### Requisitos
 
-- **Python 3** (ya lo tienes en tu equipo).
+- **Python 3** (compatible incluso con Windows 2000, Windows XP y Windows 7).
 - **No necesita pip, Flask, ni ningún paquete adicional** — todo es
   librería estándar de Python, así que funciona incluso en equipos
   restringidos (centros educativos, aulas Abalar) sin permisos de
@@ -64,7 +60,7 @@ bash iniciar.sh
 
 ### Opción A — Doble clic
 
-1. Conecta el pen drive y entra en la carpeta `miguelasgo-tube-local`.
+1. Conecta el pen drive y entra en la carpeta `LocalTube`.
 2. Doble clic en `iniciar.sh` → elige "Ejecutar" si tu gestor de
    archivos te lo pregunta.
 3. Si no pasa nada (común en pen drives FAT32, o en Dolphin/KDE sin
@@ -74,7 +70,7 @@ bash iniciar.sh
 ### Opción B — Manual desde terminal
 
 ```bash
-cd /media/usuario/TU_PEN/miguelasgo-tube-local
+cd /media/usuario/TU_PEN/LocalTube
 python3 server.py
 ```
 
@@ -82,7 +78,7 @@ Verás algo así:
 
 ```
 ========================================================
-  🎬  MIGUELASGO TUBE - Servidor local
+  🎬  LOCALTUBE - Servidor local
 ========================================================
   En este equipo:   http://localhost:8000
   En tu red local:  http://192.168.1.XX:8000
