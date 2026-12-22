@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Miguelasgo Tube</title>
+<title>LocalTube</title>
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1019,7 +1019,7 @@ body.dark-mode .menu-perfil-item:hover { background: #272727; }
 <header>
     <div class="logo" id="logo-home">
         <span class="play-icon"><svg viewBox="0 0 24 24" fill="#fff"><polygon points="6,4 20,12 6,20"/></svg></span>
-        Miguelasgo<span class="tube">Tube</span>
+        Local<span class="tube">Tube</span>
     </div>
 
     <div class="search-wrapper">
@@ -1362,8 +1362,8 @@ let modoTendencias = false;
 let posicionGuardadaActual = 0;
 let intervaloGuardarPosicion = null;
 
-const CLAVE_SESION = 'miguelasgotube_sesion';
-const CLAVE_USUARIO = 'miguelasgotube_usuario';
+const CLAVE_SESION = 'localtube_sesion';
+const CLAVE_USUARIO = 'localtube_usuario';
 
 function obtenerSesion() { return localStorage.getItem(CLAVE_SESION) || ''; }
 function guardarSesion(token, usuario) {
@@ -1383,7 +1383,7 @@ function cabecerasAuth() {
 
 const CATEGORIAS = ['Todos','Gaming','Tecnología','Música','Educación','Vlog','Tutorial','Humor','Otros'];
 
-const CLAVE_TEMA = 'miguelasgotube_tema';
+const CLAVE_TEMA = 'localtube_tema';
 
 function inicializarTema() {
     const guardado = localStorage.getItem(CLAVE_TEMA);
@@ -1999,7 +1999,7 @@ async function incrementarVistas(id) {
     } catch (e) { /* silencioso, no crítico */ }
 }
 
-const CLAVE_LIKES = 'miguelasgotube_likes';
+const CLAVE_LIKES = 'localtube_likes';
 
 function obtenerLikesLocales() {
     try { return JSON.parse(localStorage.getItem(CLAVE_LIKES)) || {}; }
@@ -2038,7 +2038,7 @@ document.getElementById('btn-like').onclick = async () => {
 };
 
 // ── Dislike ────────────────────────────────────────────────────
-const CLAVE_DISLIKES = 'miguelasgotube_dislikes';
+const CLAVE_DISLIKES = 'localtube_dislikes';
 function obtenerDislikesLocales() {
     try { return JSON.parse(localStorage.getItem(CLAVE_DISLIKES)) || {}; }
     catch { return {}; }
