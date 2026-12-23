@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Miguelasgo Tube - Servidor local (modificado con nuevas características):
+LocalTube - Servidor local - Características:
 - dislikes, tags, visibilidad (privado/publico)
 - suscripciones + feed
 - notificaciones para suscriptores tras subida
@@ -995,7 +995,7 @@ class TubeHandler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     ip_local = obtener_ip_local()
     print("=" * 56)
-    print("  🎬  MIGUELASGO TUBE - Servidor local (mejorado)")
+    print("  🎬  LOCALTUBE - Servidor local")
     print("=" * 56)
     print(f"  En este equipo:   http://localhost:{PUERTO}")
     print(f"  En tu red local:  http://{ip_local}:{PUERTO}")
