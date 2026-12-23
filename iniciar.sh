@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================
-#  Miguelasgo Tube - Lanzador para Linux
+#  LocalTube - Lanzador para Linux
 #  Doble clic (o "Ejecutar" / "Run in terminal") para arrancar.
 #
 #  No necesita pip ni instalar nada: usa solo la librería
@@ -12,7 +12,7 @@
 cd "$(dirname "$0")"
 
 echo "============================================================"
-echo "  🎬  MIGUELASGO TUBE - Iniciando..."
+echo "  🎬  LOCALTUBE - Iniciando..."
 echo "============================================================"
 
 # ── Comprobar que Python 3 existe ──────────────────────────────
