@@ -995,16 +995,16 @@ class TubeHandler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     ip_local = obtener_ip_local()
     print("=" * 56)
-    print("  🎬  LOCALTUBE - Servidor local")
+    print(" LOCALTUBE - Servidor local")
     print("=" * 56)
     print(f"  En este equipo:   http://localhost:{PUERTO}")
     print(f"  En tu red local:  http://{ip_local}:{PUERTO}")
     print("=" * 56)
     if FFMPEG_DISPONIBLE:
-        print("  ✅ ffmpeg detectado: se generarán miniaturas reales.")
+        print(" ffmpeg detectado: se generarán miniaturas reales.")
     else:
-        print("  ⚠️  ffmpeg no encontrado: no habrá miniaturas reales.")
-    print("  🔐 Sistema de cuentas activo (usuario + contraseña).")
+        print(" ffmpeg no encontrado: no habrá miniaturas reales.")
+    print(" Sistema de cuentas activo (usuario + contraseña).")
     print("=" * 56)
     print("  Comparte la segunda URL con otros dispositivos")
     print("  conectados a la MISMA red WiFi para que puedan")
