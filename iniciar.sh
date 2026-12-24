@@ -12,12 +12,12 @@
 cd "$(dirname "$0")"
 
 echo "============================================================"
-echo "  🎬  LOCALTUBE - Iniciando..."
+echo "  LOCALTUBE - Iniciando..."
 echo "============================================================"
 
 # ── Comprobar que Python 3 existe ──────────────────────────────
 if ! command -v python3 &> /dev/null; then
-    echo "❌ No se encontró 'python3' en este equipo."
+    echo "No se encontró 'python3' en este equipo."
     echo "   Instálalo desde tu gestor de paquetes e inténtalo de nuevo."
     read -p "Pulsa ENTER para cerrar..."
     exit 1
