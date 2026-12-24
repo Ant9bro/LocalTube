@@ -8,7 +8,7 @@
 :: ============================================================
 
 echo "============================================================"
-echo "  🎬  LOCALTUBE - Iniciando..."
+echo " LOCALTUBE - Iniciando..."
 echo "============================================================"
 
 :: ── Arrancar el servidor (en primer plano, para ver los logs) ──
